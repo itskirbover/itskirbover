@@ -3,7 +3,7 @@
 
 i'm kirbo. georgian student, long-time linux user, learning cybersecurity. currently working on [quark](https://github.com/itskirbover/quark) and a few other projects.
 
-i study mostly web security and programming. reverse engineering sometimes (check out my [crackme guides](https://github.com/itskirbover/crackmes).
+i study mostly web security and programming. reverse engineering sometimes (check out my [crackme guides](https://github.com/itskirbover/crackmes)).
 
 ### ✧ socials ✧
 you can contact me on tumblr, instagram or discord. my dms are always open.
